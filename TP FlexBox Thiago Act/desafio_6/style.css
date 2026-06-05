@@ -1,0 +1,19 @@
+.secciones {
+    display:flex;
+    gap: 10px;
+}
+
+.intro {
+    order: 0;
+}
+
+.info {
+    order: 1;
+}
+
+.destacado {
+    order: -1;
+}
+div {
+    font-size: 2rem;
+}

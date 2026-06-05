@@ -1,0 +1,1 @@
+Es necesario darle una altura al contenedor (como 100vh) para que el centrado vertical para que funcione ya que sino siempre quedara en la parte superior, y al darle una altura como el de la pantalla completa, el contenedor se centrara al medio de la pantalla. Sin esto la tarjeta se quedaria al medio de forma horizontal pero en vertical quedaria no se podria acomodar.

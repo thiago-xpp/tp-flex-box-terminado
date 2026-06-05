@@ -1,0 +1,1 @@
+El error era que tenia justify-content que los alinea de forma horizontal en vez de vertical. Lo correcto era usar aling-item: center, ya que este los alinea de forma central en vertical.

@@ -1,0 +1,1 @@
+cuando usas flex-direction: column, el eje principal pasa a ser el vertical. Esto si cambia como funciona el justify-conten, ya que ahora va a separa de forma vertical.

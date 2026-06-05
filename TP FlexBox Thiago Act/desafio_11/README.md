@@ -1,0 +1,2 @@
+No funciona con el flex-grow cuando se pone en el contenedor ya que el contenedor es la caja mas granja que contiene los elementos, y no se puede rellenar asimismo. Deberia ir en el elemento
+ .contenido asi ocupa todo el espacio que sobra que no esta siendo ocupado por la barra lateral.

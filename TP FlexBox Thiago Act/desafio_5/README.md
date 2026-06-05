@@ -1,0 +1,1 @@
+ para que .contenido ocupe el espacio restante use la propiedad flex-grow:1, si hubiera usado grow 2 en vez de grow 1 no pasaria nada, ya que la barra latera tiene un ancho de 200px fijo.

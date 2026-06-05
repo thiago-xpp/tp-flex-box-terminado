@@ -1,0 +1,9 @@
+.grilla {
+ display: flex;
+ gap: 16px;
+ flex-wrap: wrap;
+}
+.tarjeta {
+ width: 200px;
+ height: 150px;
+}

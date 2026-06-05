@@ -1,0 +1,1 @@
+el order tiene un valor de 0 por defecto. Para mi es útil poder cambiar el orden visual sin modificar el HTML pq no hay que escribir tanto, y es mucho mas facil a la hora de programar. Cambias un numero y los elementos cambian de lugar en vez de copiar y mover el codigo de linea en el html.

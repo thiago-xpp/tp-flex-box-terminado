@@ -1,0 +1,9 @@
+.layout {
+ display: flex;
+}
+
+.sidebar { width: 200px; }
+
+.contenido { 
+    background: #eee;
+    flex-grow: 1; }

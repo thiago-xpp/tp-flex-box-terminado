@@ -1,0 +1,1 @@
+ si no ponés flex-wrap: wrap las imagenes quedan acomodadas horizontalmente asi: 1 2 3 4 5. Y  cuantas estas imagenes se quedaan sin espacio horizontalmente se van alargando verticalmente.

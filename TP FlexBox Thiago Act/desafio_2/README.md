@@ -1,0 +1,1 @@
+Si uso align-items: stretch en vez de aling-items: center, las cajas se pondrian todas por por la parte superior del contenedor, en cambio el center hace que todas queden al medio sin importar su tamaño

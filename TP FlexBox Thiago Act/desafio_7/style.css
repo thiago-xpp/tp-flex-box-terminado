@@ -1,0 +1,18 @@
+.fila {
+    display:flex;
+    height: 100px;
+    gap: 10px;
+
+}
+
+.caja {
+ align-self: flex-start;
+
+}
+.caja_especial {
+  align-self: flex-end;
+
+}
+div {
+  font-size: 2rem;
+}
